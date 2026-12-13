@@ -1,5 +1,18 @@
 # Dashboards-Tableau-Public
-Telling stories through data...
+Influence of AI on students' academic performance
+
+At first glance, Artificial Intelligence’s use in STEM careers seems like a success story: students are achieving higher grades in less time. However, by crossing performance metrics with mental health metrics, we discovered a hidden cost that completely changes how the data is read.
+To understand this phenomenon, we isolate the STEM segment – the one with the highest adoption of AI – and evaluate not only GPA, but also study hours, anxiety levels, and the risk of burnout. The first finding is positive: AI acts as an Accelerator of understanding. This made it possible to reduce the study hours for exams and, even so, boost academic performance by almost 7% compared to other areas.
+This is where analysis becomes critical. The gain in efficiency has a flip side: as traditional study time decreases, student insecurity about their own mastery of the subject increases. In data, this reflects as a direct increase in anxiety indicators and, consequently, as an early warning of burnout.
+In short, we are seeing a 7% improvement in performance driven by AI, but funded by the psychological well-being of the student. Now the challenge is identify where use of AI stops a support tool to become an academic risk factor.
+
+Influencia de la IA en el rendimiento académico de los estudiantes
+
+A simple vista, la adopción de la Inteligencia Artificial en carreras STEM parece un caso de éxito: los estudiantes están logrando notas más altas en menos tiempo. Sin embargo, al cruzar las métricas de rendimiento con las de salud mental, descubrimos un costo oculto que cambia por completo la interpretación de los datos.
+Para entender este fenómeno, aislamos el segmento STEM —el de mayor adopción de IA— y evaluamos no solo el GPA, sino también las horas de estudio, los niveles de ansiedad y el riesgo de burnout. El primer hallazgo es positivo: la IA actúa como un acelerador de comprensión. Esto permitió reducir las horas de estudio frente a los exámenes y, aun así, impulsar el rendimiento académico en casi un 7% respecto a otras áreas.
+Aquí es donde el análisis se vuelve crítico. Esa ganancia en eficiencia tiene una contracara: a medida que cae el tiempo de estudio tradicional, se dispara la inseguridad del estudiante sobre su propio dominio del tema. En los datos, esto se refleja como un incremento directo en los indicadores de ansiedad y, consecuentemente, en una alerta temprana de burnout.
+En resumen, estamos viendo una mejora del 7% en el rendimiento impulsada por la IA, pero financiada con el bienestar psicológico del estudiante. El reto ahora es identificar en qué umbral el uso de la IA deja de ser una herramienta de apoyo para convertirse en un factor de riesgo académico.
+
 
 <h1 align="center">Hi 👋, I'm Estefanía</h1>
 <h3 align="center">A Data Analysis Trainee & Chemical Engineer from Argentina</h3>
