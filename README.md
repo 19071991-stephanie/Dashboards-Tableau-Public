@@ -20,6 +20,7 @@
 <p align="center">
   <img src="https://github.com/19071991-stephanie/Dashboards-Tableau-Public/blob/main/Tableau-Public-AI.png" alt="Analysis of the influence of AI on academic performance" width="500" />
 </p>
+
 View Dashboard on [Tableau Public](https://public.tableau.com/views/InfluenceofAIonstudentsacademicperformance/Influence_AI?:language=es-ES&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 
