@@ -17,7 +17,7 @@
 
 <p align="justify">En resumen, estamos viendo una mejora del 7% en el rendimiento impulsada por la IA, pero financiada con el bienestar psicológico del estudiante. El reto ahora es identificar en qué umbral el uso de la IA deja de ser una herramienta de apoyo para convertirse en un factor de riesgo académico.</p>
 
-!(/assets/images/Tableau-Public-AI.png)
+!([/assets/images/Tableau-Public-AI.png](https://github.com/19071991-stephanie/Dashboards-Tableau-Public/blob/main/Tableau-Public-AI.png))
 
 View Dashboard on [Tableau Public](https://public.tableau.com/views/InfluenceofAIonstudentsacademicperformance/Influence_AI?:language=es-ES&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
