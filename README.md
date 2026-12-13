@@ -1,9 +1,12 @@
 # Dashboards-Tableau-Public
 ## <ins>Influence of AI on students' academic performance</ins>
-<p style="text-align: justify;"> At first glance, Artificial Intelligence’s use in STEM careers seems like a success story: students are achieving higher grades in less time. However, by crossing performance metrics with mental health metrics, we discovered a hidden cost that completely changes how the data is read.
-To understand this phenomenon, we isolate the STEM segment – the one with the highest adoption of AI – and evaluate not only GPA, but also study hours, anxiety levels, and the risk of burnout. The first finding is positive: AI acts as an Accelerator of understanding. This made it possible to reduce the study hours for exams and, even so, boost academic performance by almost 7% compared to other areas.
-This is where analysis becomes critical. The gain in efficiency has a flip side: as traditional study time decreases, student insecurity about their own mastery of the subject increases. In data, this reflects as a direct increase in anxiety indicators and, consequently, as an early warning of burnout.
-In short, we are seeing a 7% improvement in performance driven by AI, but funded by the psychological well-being of the student. Now the challenge is identify where use of AI stops a support tool to become an academic risk factor.</p>
+<p style="text-align: justify;"> At first glance, Artificial Intelligence’s use in STEM careers seems like a success story: students are achieving higher grades in less time. However, by crossing performance metrics with mental health metrics, we discovered a hidden cost that completely changes how the data is read.</p>\
+  
+<p style="text-align: justify;">To understand this phenomenon, we isolate the STEM segment – the one with the highest adoption of AI – and evaluate not only GPA, but also study hours, anxiety levels, and the risk of burnout. The first finding is positive: AI acts as an Accelerator of understanding. This made it possible to reduce the study hours for exams and, even so, boost academic performance by almost 7% compared to other areas.</p>\
+
+<p style="text-align: justify;">This is where analysis becomes critical. The gain in efficiency has a flip side: as traditional study time decreases, student insecurity about their own mastery of the subject increases. In data, this reflects as a direct increase in anxiety indicators and, consequently, as an early warning of burnout.</p>\
+
+<p style="text-align: justify;">In short, we are seeing a 7% improvement in performance driven by AI, but funded by the psychological well-being of the student. Now the challenge is identify where use of AI stops a support tool to become an academic risk factor.</p>
 
 ## <ins>Influencia de la IA en el rendimiento académico de los estudiantes</ins>
 <p style="text-align: justify;"> A simple vista, la adopción de la Inteligencia Artificial en carreras STEM parece un caso de éxito: los estudiantes están logrando notas más altas en menos tiempo. Sin embargo, al cruzar las métricas de rendimiento con las de salud mental, descubrimos un costo oculto que cambia por completo la interpretación de los datos.
